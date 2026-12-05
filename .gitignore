@@ -1,0 +1,31 @@
+# Environment files at any depth
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+
+# Local credentials and private keys
+.netrc
+_netrc
+.git-credentials
+.npmrc
+.pypirc
+.secrets
+.secrets.*
+secrets/
+secrets.*
+credentials/
+credentials.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ecdsa*
+id_ed25519*
+
+# Local workspace files
+.DS_Store
+/work/
+/outputs/
